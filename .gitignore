@@ -1,0 +1,33 @@
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+
+# Large datasets and artifacts
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Logs and archives
+*.log
+*.zip
